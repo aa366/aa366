@@ -1,0 +1,22 @@
+[Your Name]
+[Your Email] | [Your Phone] | [GitHub Link] | [Portfolio Link]
+[Date]
+
+Hiring Manager
+[Company Name]
+[Company Address]
+
+Subject: Application for Front-End Developer Position
+
+Dear Hiring Manager,
+
+I am excited to apply for the Front-End Developer position at [Company Name]. With strong expertise in HTML, CSS, JavaScript, TypeScript, React, Next.js, Tailwind, ShadCN, Material UI, and modern web best practices, I specialize in crafting user interfaces that are not only visually appealing but also optimized for performance and accessibility.
+
+In my projects, I have leveraged responsive design principles, Lighthouse performance tuning, lazy loading, and Firebase integration to deliver seamless, high-quality user experiences. My proficiency with Git, GitHub, and Vercel ensures efficient version control, collaboration, and deployment workflows. You can explore my work on GitHub ([GitHub link]) — where I consistently push code that blends creativity with clean, maintainable architecture.
+
+I approach front-end development as both an art and a science — balancing intuitive design with robust, scalable code. I thrive in environments that value innovation, collaboration, and continuous learning, and I am confident that my technical skill set and creative mindset will bring value to your development team.
+
+I would welcome the opportunity to discuss how my skills and experience can contribute to [Company Name]’s projects. Thank you for considering my application.
+
+Best regards,
+[Your Name]

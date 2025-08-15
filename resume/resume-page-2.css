@@ -1,0 +1,39 @@
+
+:root{
+    --black : rgb(0, 0, 0);
+    --secondary-color :rgb(0, 126, 143);
+}
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+     font-family: "Saira Condensed", sans-serif;
+    
+    font-weight: 550;
+}
+body{
+    padding: 1rem;
+}
+a{
+   
+    text-decoration: none;
+    color: var(--secondary-color);
+
+}
+ul{
+    list-style-position: inside;
+}
+.sections{
+    height: 70vh;
+    padding: 0 .5rem;
+    display: flex;
+    font-size: 1.3rem;
+    flex-direction: column;
+    justify-content: space-between;
+}
+.sections h1{
+    font-size: 2rem;
+}
+hr{
+    margin: .5rem 0;
+}

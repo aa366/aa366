@@ -1,0 +1,89 @@
+
+:root{
+    --black : rgb(0, 0, 0);
+    --secondary-color :rgb(0, 126, 143);
+}
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+     font-family: "Saira Condensed", sans-serif;
+    
+    font-weight: 550;
+}
+a{
+   
+    text-decoration: none;
+    color: var(--secondary-color);
+
+}
+ul{
+    list-style-position: inside;
+}
+.header{
+    display: flex;
+    justify-items: center;
+    align-items: center;
+    padding: 1rem;
+
+    gap: 1rem;
+}
+.header > h1{
+    font-size: 3rem;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+
+}
+.header-ul{
+    display: flex;
+    justify-content: space-between;
+    padding:  1rem 0 ;
+    
+}
+.links{
+    padding: 1rem;
+    gap: .5rem;
+
+}
+.links-head{
+    display: flex;
+    justify-content: space-between;
+    
+
+}
+.skills{
+    padding: 1rem;
+}
+
+.skills>div{
+    display: flex;
+    justify-content: space-between;
+    padding:0 1rem;
+    
+}
+.skills ul{
+    display: flex;
+    flex-direction: column;
+    font-size: 1.3rem;
+   list-style-type: none;
+
+}
+.Skills-frontend-ul{
+    display: flex;
+    justify-content: space-between;
+    gap: 2rem;
+    
+
+}
+
+.exp{
+    padding:  0 1rem ;
+    
+}
+.exp h2{
+    /* height:6.55rem;
+    display: flex; */
+  display: flex;
+  justify-content: space-between;
+}
